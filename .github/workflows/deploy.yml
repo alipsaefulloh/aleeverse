@@ -20,7 +20,7 @@ jobs:
 
       - name: Install dependencies & build Vite assets
         run: |
-          npm ci
+          npm install
           npm run build
 
       - name: Sync files to InfinityFree via FTP
