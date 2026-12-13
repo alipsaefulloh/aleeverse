@@ -22,6 +22,7 @@ jobs:
         run: |
           npm install
           npm run build
+          rm -rf build && cp -r public/build build
 
       - name: Sync files to InfinityFree via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
