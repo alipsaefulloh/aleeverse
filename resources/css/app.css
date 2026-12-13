@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  /* Kartu & container timbul (Warm Stone) */
+  .neu-card {
+    background-color: #EBE9E4;
+    border-radius: 1.5rem;
+    border: 1px solid rgba(250, 249, 247, 0.75);
+    box-shadow: 
+      8px 8px 16px #C6C3BC,
+      -8px -8px 16px #FAF9F7;
+  }
+
+  /* Pill timbul (Navbar & Status Badge) */
+  .neu-pill {
+    background-color: #EBE9E4;
+    border-radius: 9999px;
+    border: 1px solid rgba(250, 249, 247, 0.75);
+    box-shadow: 
+      5px 5px 10px #C6C3BC,
+      -5px -5px 10px #FAF9F7;
+  }
+
+  /* Tombol & ikon box timbul */
+  .neu-btn {
+    background-color: #EBE9E4;
+    border: 1px solid rgba(250, 249, 247, 0.75);
+    box-shadow: 
+      5px 5px 10px #C6C3BC,
+      -5px -5px 10px #FAF9F7;
+    transition: all 0.2s ease;
+  }
+
+  .neu-btn:hover {
+    box-shadow: 
+      3px 3px 6px #C6C3BC,
+      -3px -3px 6px #FAF9F7;
+  }
+
+  /* Tombol CTA berwarna Tomato Red dengan elevasi soft */
+  .neu-btn-accent {
+    box-shadow: 
+      4px 4px 10px #C6C3BC,
+      -4px -4px 10px #FAF9F7;
+    transition: all 0.2s ease;
+  }
+
+  .neu-btn-accent:hover {
+    box-shadow: 
+      2px 2px 6px #C6C3BC,
+      -2px -2px 6px #FAF9F7;
+  }
+
+  /* Efek cekung ke dalam (input form, badge, & klik tombol) */
+  .neu-inset,
+  .neu-btn:active {
+    background-color: #EBE9E4;
+    border: 1px solid rgba(250, 249, 247, 0.4);
+    box-shadow: 
+      inset 4px 4px 8px #C6C3BC,
+      inset -4px -4px 8px #FAF9F7;
+  }
+}
